@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #fff8f0;
+    color: #4a2f2b;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    justify-content: center;
+    text-align: center;
+}
+
+.logo {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.header-copy h1 {
+    margin: 0;
+    font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.header-copy p {
+    margin: 0.5rem 0 0;
+    font-size: 1.05rem;
+    opacity: 0.85;
+}
+
+ main{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+
+}
+
+button {
+    background: #7c4f4d;
+    color: #fff;
+    border: none;
+    padding: 1rem 1.8rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #a05a57;
+}
+.menu-nav{
+    background:#6F4E37;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.menu-nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin:0;
+    padding:0;
+}
+
+.menu-nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.menu-nav a:hover{
+    color:#FFD700;
+}
+
+section{
+   
+    margin-bottom: 60px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+section h2{
+    text-align:center;
+    color:#6F4E37;
+    font-size:36px;
+}
+
+section h3{
+    margin-top:30px;
+    color:#8B4513;
+}
+
+.producto{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    margin:15px 0;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.producto h4{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+}
+
+.producto span{
+    color:#A0522D;
+    font-weight:bold;
+}
+.btn-arriba{
+    display:block;
+    width:160px;
+    margin:40px auto;
+    padding:12px;
+    background:#6F4E37;
+    color:white;
+    text-align:center;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.btn-arriba:hover{
+    background:#8B5A2B;
+}
+.btn-arriba:hover{
+    background:#8B5A2B;
+}
+
+/* ========================= */
+/* DISEÑO PARA CELULARES */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .menu-nav ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main{
+        width:95%;
+        padding:15px;
+    }
+
+    section{
+        width:100%;
+        padding:20px;
+        margin-bottom:30px;
+    }
+
+    .producto h4{
+        flex-direction: column;
+        align-items:flex-start;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    h3{
+        font-size:22px;
+    }
+
+    p{
+        font-size:16px;
+    }
+}

@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Chapito</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <img src="logo - copia.png" alt="Logo de Los Chapitos" class="logo">
+        <div class="header-copy">
+            <h1>☕ Café Chapito</h1>
+            <p>Más que una cafetería, una experiencia.</p>
+        </div>
+    </header>
+
+    <section id="nosotros">
+    <h2>☕ Sobre Nosotros</h2>
+
+    <p>
+                En Café Chapito creemos que cada taza es una
+                experiencia. Nuestro objetivo es ofrecer bebidas,
+                postres y comidas preparados con ingredientes de 
+                calidad en un ambiente acogedor junto con muchas 
+                dinamicas y promos, ideal para venir ideal para 
+                venir acompañado de tus personas especiales y tus mascotas.
+                    
+    </p>
+    </section>
+
+</section  id="instagram">
+ <h2>📸 Instagram:</h2>
+
+<p>
+    <a href="https://www.instagram.com/cafechapito/" target="_blank">
+        @cafechapito 
+    </a>
+</p>
+</section>
+
+<section id="horario">
+
+    <h2>🕒 Horario de Atención</h2>
+
+    <p>Lunes a Viernes: 8:00 a.m. - 9:00 p.m.</p>
+    <p>Sábados: 9:00 a.m. - 10:00 p.m.</p>
+    <p>Domingos: 9:00 a.m. - 8:00 p.m.</p>
+
+</section>
+
+<section id="ubicacion">
+
+    <h2>📍 Ubicación</h2>
+
+    <p>Av. Principal 123, Lima - Perú</p>
+
+</section>
+
+<nav class="menu-nav">
+    <ul>
+        <li><a href="#cafes">☕ Cafés</a></li>
+        <li><a href="#postres">🍰 Postres</a></li>
+        <li><a href="#comidas">🍔 Comidas</a></li>
+        <li><a href="#box">📦 Box Chapito</a></li>
+    </ul>
+</nav>
+    <main>
+<section id="cafes">
+
+    <h2>☕ Menú de Cafés</h2>
+
+    <p>Cada taza, un momento especial</p>
+    <p>Hecho con amor para ti</p>
+
+    <h3>☕ CLÁSICOS</h3>
+
+    <div class="producto">
+    <h4>Espresso <span>S/ 6.00</span></h4>
+    <p>Café concentrado, intenso y aromático.</p>
+
+        <button onclick="agregarCarrito('Espresso', 6)">
+        Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Americano <span>S/ 7.00</span></h4>
+        <p>Espresso diluido en agua caliente.</p>
+
+        <button onclick="agregarCarrito('Americano', 7)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Capuchino <span>S/ 9.00</span></h4>
+        <p>Espresso con espuma de leche y un toque de cacao.</p>
+        <button onclick="agregarCarrito('Capuchino', 9)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Latte <span>S/ 9.00</span></h4>
+        <p>Espresso con leche vaporizada.</p>
+        <button onclick="agregarCarrito('Latte', 9)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Mocha <span>S/ 10.00</span></h4>
+        <p>Espresso con chocolate y leche vaporizada.</p>
+        <button onclick="agregarCarrito('Mocha', 10)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Mocaccino <span>S/ 10.00</span></h4>
+        <p>Mezcla de espresso, chocolate y leche.</p>
+        <button onclick="agregarCarrito('Mocaccino', 10)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Cortado <span>S/ 7.50</span></h4>
+        <p>Espresso con un poco de leche.</p>
+        <button onclick="agregarCarrito('Cortado', 7.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Macchiato <span>S/ 7.00</span></h4>
+        <p>Espresso con una pequeña cantidad de espuma de leche.</p>
+        <button onclick="agregarCarrito('Macchiato', 7)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <h3>☕ ESPECIALES</h3>
+
+    <div class="producto">
+        <h4>Latte Vainilla <span>S/ 10.50</span></h4>
+        <p>Latte con un toque de vainilla.</p>
+        <button onclick="agregarCarrito('Latte Vainilla', 10.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Caramelo Macchiato <span>S/ 11.00</span></h4>
+        <p>Espresso con vainilla, leche y salsa de caramelo.</p>
+        <button onclick="agregarCarrito('Caramelo Macchiato', 11)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Avellana Latte <span>S/ 10.50</span></h4>
+        <p>Latte con sabor a avellana.</p>
+        <button onclick="agregarCarrito('Avellana Latte', 10.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Chocolate Blanco Mocha <span>S/ 11.00</span></h4>
+        <p>Mocha con un toque de chocolate blanco.</p>
+        <button onclick="agregarCarrito('Chocolate Blanco Mocha', 11)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Café Chapito <span>S/ 11.50</span></h4>
+        <p>Nuestra especialidad: espresso, leche vaporizada, caramelo y un toque de canela.</p>
+        <button onclick="agregarCarrito('Café Chapito', 11.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <h3>☕ EXTRAS</h3>
+
+    <div class="producto">
+        <h4>Leche vegetal <span>S/ 2.00</span></h4>
+        <p>Almendra, avena o soya.</p>
+        <button onclick="agregarCarrito('Leche vegetal', 2)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Shot de espresso <span>S/ 2.00</span></h4>
+        <p>Agrega un shot extra de espresso.</p>
+        <button onclick="agregarCarrito('Shot de espresso', 2)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Salsa extra <span>S/ 1.50</span></h4>
+        <p>Caramelo, chocolate o vainilla.</p>
+        <button onclick="agregarCarrito('Salsa extra', 1.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Crema batida <span>S/ 1.50</span></h4>
+        <p>Complemento para cualquier bebida.</p>
+        <button onclick="agregarCarrito('Crema batida', 1.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+</section>
+
+<section id="postres">
+
+    <h2>🍰 Menú de Postres</h2>
+
+    <p>Dulces momentos, mejores recuerdos</p>
+    <p>Hecho con amor para ti</p>
+
+    <h3>🍰 CLÁSICOS</h3>
+
+    <div class="producto">
+        <h4>Galletas Chapito <span>S/ 4.50</span></h4>
+        <button onclick="agregarCarrito('Galletas Chapito', 4.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Galletas de Chocolate <span>S/ 4.50</span></h4>
+        <button onclick="agregarCarrito('Galletas de Chocolate', 4.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Galletas Chinchín <span>S/ 4.50</span></h4>
+        <button onclick="agregarCarrito('Galletas Chinchín', 4.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Galletas de Pecanas <span>S/ 4.50</span></h4>
+        <button onclick="agregarCarrito('Galletas de Pecanas', 4.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Torta de Vainilla <span>S/ 10.00</span></h4>
+        <button onclick="agregarCarrito('Torta de Vainilla', 10.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Torta Red Velvet <span>S/ 11.00</span></h4>
+        <button onclick="agregarCarrito('Torta Red Velvet', 11.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Torta de Zanahoria <span>S/ 10.50</span></h4>
+        <button onclick="agregarCarrito('Torta de Zanahoria', 10.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Tres Leches <span>S/ 11.00</span></h4>
+        <button onclick="agregarCarrito('Tres Leches', 11.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Torta de Limón <span>S/ 10.00</span></h4>
+        <button onclick="agregarCarrito('Torta de Limón', 10.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Alfajor <span>S/ 6.00</span></h4>
+        <button onclick="agregarCarrito('Alfajor', 6.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Cupcake <span>S/ 6.50</span></h4>
+        <button onclick="agregarCarrito('Cupcake', 6.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Cuchareable de Galleta con Chocolate <span>S/ 5.00</span></h4>
+        <button onclick="agregarCarrito('Cuchareable de Galleta con Chocolate', 5.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Brownie <span>S/ 7.50</span></h4>
+        <button onclick="agregarCarrito('BROWNIE', 7.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Helado (1 bola) <span>S/ 6.00</span></h4>
+        <button onclick="agregarCarrito('Helado (1 bola)', 6.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Trufas de Chocolate (3 unidades) <span>S/ 5.50</span></h4>
+        <button onclick="agregarCarrito('Trufas de Chocolate (3 unidades)', 5.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <h3>🍮 MÁS DULCES Y POSTRES</h3>
+
+    <div class="producto">
+        <h4>Cheesecake <span>S/ 11.00</span></h4>
+        <button onclick="agregarCarrito('Cheesecake', 11.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Flan Casero <span>S/ 6.00</span></h4>
+        <button onclick="agregarCarrito('Flan Casero', 6.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Tiramisú <span>S/ 10.00</span></h4>
+        <button onclick="agregarCarrito('Tiramisú', 10.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Mousse de Chocolate <span>S/ 8.00</span></h4>
+        <button onclick="agregarCarrito('Mousse de Chocolate', 8.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Panna Cotta <span>S/ 7.50</span></h4>
+        <button onclick="agregarCarrito('Panna Cotta', 7.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Pie de Limón <span>S/ 9.50</span></h4>
+        <button onclick="agregarCarrito('Pie de Limón', 9.50)">
+            Agregar al carrito
+        </button>
+    </div>
+
+</section>
+
+<section id="comidas">
+
+    <h2>🍔 Menú de Comidas</h2>
+
+    <p>Sabores que acompañan tu café.</p>
+    <p>Hecho con amor para ti.</p>
+
+    <h3>🍟 ENTRADAS Y PICAR</h3>
+
+    <div class="producto">
+        <h4>Papas Fritas <span>S/ 8.00</span></h4>
+        <p>Crujientes papas fritas con un toque de sal.</p>
+        <button onclick="agregarCarrito('Papas Fritas', 8.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Alitas BBQ (6 piezas) <span>S/ 14.00</span></h4>
+        <p>Alitas de pollo bañadas en salsa BBQ.</p>
+        <button onclick="agregarCarrito('Alitas BBQ (6 piezas)', 14.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Nuggets de Pollo (6 piezas) <span>S/ 12.00</span></h4>
+        <p>Acompañados con salsa de tu elección.</p>
+        <button onclick="agregarCarrito('Nuggets de Pollo (6 piezas)', 12.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Aros de Cebolla <span>S/ 9.00</span></h4>
+        <p>Crujientes aros de cebolla empanizados.</p>
+        <button onclick="agregarCarrito('Aros de Cebolla', 9.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Nachos con Queso <span>S/ 13.00</span></h4>
+        <p>Nachos con queso fundido y jalapeños.</p>
+        <button onclick="agregarCarrito('Nachos con Queso', 13.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <h3>🍕 PIZZAS</h3>
+
+    <div class="producto">
+        <h4>Margherita <span>S/ 24.00</span></h4>
+        <p>Salsa de tomate, mozzarella y albahaca.</p>
+        <button onclick="agregarCarrito('Margherita', 24.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Pepperoni <span>S/ 26.00</span></h4>
+        <p>Salsa de tomate, mozzarella y pepperoni.</p>
+        <button onclick="agregarCarrito('Pepperoni', 26.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Hawaiana <span>S/ 26.00</span></h4>
+        <p>Salsa de tomate, mozzarella, jamón y piña.</p>
+        <button onclick="agregarCarrito('Hawaiana', 26.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Cuatro Quesos <span>S/ 28.00</span></h4>
+        <p>Mozzarella, parmesano, gorgonzola y provolone.</p>
+        <button onclick="agregarCarrito('Cuatro Quesos', 28.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Vegetariana <span>S/ 25.00</span></h4>
+        <p>Salsa de tomate, mozzarella, pimientos, champiñones y aceitunas.</p>
+        <button onclick="agregarCarrito('Vegetariana', 25.00)">
+            Agregar al carrito
+        </button>
+    </div>
+    </div>
+
+    <h3>🍔 HAMBURGUESAS</h3>
+
+    <div class="producto">
+        <h4>Clásica <span>S/ 18.00</span></h4>
+        <p>Carne de res, lechuga, tomate, cebolla y mayonesa.</p>
+        <button onclick="agregarCarrito('Clásica', 18.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Cheddar <span>S/ 20.00</span></h4>
+        <p>Carne de res, queso cheddar, lechuga, tomate y salsa especial.</p>
+        <button onclick="agregarCarrito('Cheddar', 20.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Bacon BBQ <span>S/ 22.00</span></h4>
+        <p>Carne de res, tocino, queso cheddar, aros de cebolla y salsa BBQ.</p>
+        <button onclick="agregarCarrito('Bacon BBQ', 22.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Pollo Crujiente <span>S/ 19.00</span></h4>
+        <p>Pechuga de pollo empanizada, lechuga, tomate y mayonesa.</p>
+        <button onclick="agregarCarrito('Pollo Crujiente', 19.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Vegetariana <span>S/ 18.00</span></h4>
+        <p>Hamburguesa de garbanzos, lechuga, tomate, cebolla y mayonesa.</p>
+        <button onclick="agregarCarrito('Vegetariana', 18.00)">
+            Agregar al carrito
+        </button>
+    </div>
+    </div>
+
+    <h3>🥪 SÁNDWICHES Y MÁS</h3>
+
+    <div class="producto">
+        <h4>Sándwich Club <span>S/ 17.00</span></h4>
+        <p>Pan tostado, pollo, tocino, lechuga, tomate y mayonesa.</p>
+        <button onclick="agregarCarrito('Sándwich Club', 17.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Sándwich de Jamón y Queso <span>S/ 15.00</span></h4>
+        <p>Jamón, queso, lechuga, tomate y mayonesa.</p>
+        <button onclick="agregarCarrito('Sándwich de Jamón y Queso', 15.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Ensalada César <span>S/ 16.00</span></h4>
+        <p>Lechuga, pollo, crutones, parmesano y aderezo César.</p>
+        <button onclick="agregarCarrito('Ensalada César', 16.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>Wrap de Pollo <span>S/ 17.00</span></h4>
+        <p>Tortilla de trigo, pollo, lechuga, tomate y salsa ranch.</p>
+        <button onclick="agregarCarrito('Wrap de Pollo', 17.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+</section>
+
+<section id="box">
+
+    <h2>📦 BOX DE CHAPITO</h2>
+
+    <p>Combos hechos con amor para disfrutar más.</p>
+    <p>Hecho con amor para ti.</p>
+
+    <div class="producto">
+        <h4>🐾 Amor por Chapito <span>S/ 22.00</span></h4>
+        <p>
+            Café a elección (Americano, Latte o Capuchino)<br>
+            Sándwich del día<br>
+            Galleta de patita de Chapito
+        </p>
+        <button onclick="agregarCarrito('🐾 Amor por Chapito', 22.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>🐾 Chapito Clásico <span>S/ 26.00</span></h4>
+        <p>
+            Café a elección (Americano, Latte o Capuchino)<br>
+            Galleta de patita de Chapito<br>
+            Porción de papas fritas<br>
+            Postre del día
+        </p>
+        <button onclick="agregarCarrito('🐾 Chapito Clásico', 26.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>🐾 Chapito Amigo <span>S/ 29.00</span></h4>
+        <p>
+            Bebida fría a elección (Frappé o Iced Latte)<br>
+            Galleta de patita de Chapito<br>
+            Hamburguesa clásica con papas fritas
+        </p>
+        <button onclick="agregarCarrito('🐾 Chapito Amigo', 29.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <h4>🐾 Chapito por Siempre <span>S/ 34.00</span></h4>
+        <p>
+            Taza de cerámica exclusiva de Chapito<br>
+            Sándwich gourmet<br>
+            Galleta de patita de Chapito
+        </p>
+        <button onclick="agregarCarrito('🐾 Chapito por Siempre', 34.00)">
+            Agregar al carrito
+        </button>
+    </div>
+
+    <p style="text-align:center; margin-top:40px;">
+        <strong>Disfruta cada momento en Café Chapito, donde cada detalle está hecho para ti.</strong>
+    </p>
+
+</section>
+
+<<section id="carrito">
+
+    <h2>🛒 Mi Pedido</h2>
+
+    <ul id="lista-carrito"></ul>
+
+    <h3>Total: S/ <span id="total">0.00</span></h3>
+
+    <button onclick="mostrarFormulario()">
+        Realizar pedido
+    </button>
+
+</section>
+
+<div id="formularioPedido" style="display:none;">
+
+    <h2>📋 Realizar Pedido</h2>
+
+    <label>Nombre:</label><br>
+    <input type="text" id="nombreCliente"><br><br>
+
+    <label>Mesa:</label><br>
+    <input type="number" id="mesaCliente"><br><br>
+
+    <button onclick="enviarPedido()">
+        Enviar Pedido
+    </button>
+
+</div>
+
+<div id="estadoPedido" style="display:none;">
+
+    <h2>📦 Estado de tu pedido</h2>
+
+    <p id="textoEstado">Esperando...</p>
+
+</div>
+
+</main>
+
+<a href="#" class="btn-arriba">↑ Volver arriba</a>
+<script type="module" src="firebase.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
